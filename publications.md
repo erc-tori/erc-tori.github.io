@@ -92,6 +92,30 @@ target='new'>
         </td>
       </tr>
       
+      
+            <tr height="75pt"/>
+ 
+         <tr>
+        <td width='25%'>
+        <a
+href="https://hal.science/hal-05870487"
+target='new'>
+          <img src='https://julien-tierny.github.io/img/lukasczyk_tvcg26_mini.png' width="100%"/></a>
+        </td>
+        <td width="2%" />
+        <td width="77%">
+                <a target='new' href="https://hal.science/hal-05870487">
+                A Taxonomy for Feature Tracking in Time-Varying Piecewise-Linear Scalar Fields
+        </a><br>
+        <br>
+        Jonas Lukasczyk, Emma Nilsson, Florian Wetzels, Andrea Schnorr, Mathieu Pont, Ingrid Hotz, Ross Maciejewski, Julien Tierny, Christoph Garth
+        <br><br>
+        <b>IEEE Transactions on Visualization and Computer Graphics</b><br>
+        Accepted, 2026.<br>
+        </td>
+      </tr>
+      
+      
         <tr height="75pt"/>
         
         <tr>
